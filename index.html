@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>modelproject</title>
+  </head>
+  <body>
+        <div id="tag" style="display: none;">
+        <!-- position:relative;约束子元素绝对定位参照点 -->
+        <div style="position:relative;width:400px;height:322px;color: #fff;">
+            <!-- 图片绝对定位100%填充父元素，作为标签的背景 -->
+            <img src="./static/信息背景.png" alt="" style="width:100%;position: absolute;left: 0px;top: 0px;">
+
+            <!-- 名称、存储量、设备状态、等信息叠加到背景图上即可 -->
+            <div style="position:absolute;left:48px;top:36px;font-size:16px;">
+                <div style="font-size:20px;font-weight: 400;">
+                    <span id="name">设备A</span>
+                </div>
+                <div style="margin-top: 30px;">
+                    <span style="font-weight: 400;margin-left: 80px;font-size: 40px;color: #00ffff;">123 L</span>
+                </div>
+                <div style="margin-top: 20px;">
+                    <span style="color: #ccc;font-weight: 300;">姓名</span><span
+                        style="font-weight: 400;margin-left: 30px;">郑XX</span>
+                </div>
+                <div style="margin-top: 10px;">
+                    <span style="color: #ccc;font-weight: 300;">学号</span><span
+                        style="font-weight: 400;margin-left: 30px;">123</span>
+                </div>
+            </div>
+            <div style="position:absolute;left:285px;top:35px;">
+                <span style="color: #ffff00;">异常</span>
+            </div>
+
+            <div style="position:absolute;left:350px;top:20px;">
+                <img id="close" src="./static/关闭.png" width="32" style="pointer-events: auto;">
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/main-5场景标注.js"></script>
+  </body>
+</html>
